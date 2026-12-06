@@ -1,0 +1,49 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databases and generated files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+tmp/
+temp/
+
+# IDE and platform configuration
+.vscode/
+.idea/
+.claude/
+.voc/
+.ssh/
+.config/
+.local/
+.cache/
+
+# User and shell configuration
+.bashrc
+.bash_history
+.gitconfig
+
+# Operating-system files
+.DS_Store
+Thumbs.db
